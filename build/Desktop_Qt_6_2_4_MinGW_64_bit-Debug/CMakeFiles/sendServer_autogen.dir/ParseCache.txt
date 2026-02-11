@@ -2,6 +2,8 @@
 D:/work_software/Qt_work_project/sendServer/sendfile.cpp
 D:/work_software/Qt_work_project/sendServer/mainwindow.h
  mmc:Q_OBJECT
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/QObject
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/QThread
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qalgorithms.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qanystringview.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qarraydata.h
@@ -22,18 +24,25 @@ D:/work_software/Qt_work_project/sendServer/mainwindow.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontainerfwd.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontainerinfo.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontainertools_impl.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontiguouscache.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdatastream.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdeadlinetimer.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdebug.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qelapsedtimer.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qflags.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qgenericatomic.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qglobal.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qglobalstatic.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qhash.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qhashfunctions.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qiodevice.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qiodevicebase.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qiterable.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qiterator.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qline.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qlist.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qlogging.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qmap.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qmargins.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qmath.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qmetacontainer.h
@@ -51,12 +60,15 @@ D:/work_software/Qt_work_project/sendServer/mainwindow.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qrefcount.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qscopedpointer.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qscopeguard.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qset.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qshareddata.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qshareddata_impl.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qsharedpointer.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qsharedpointer_impl.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qsize.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstring.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringalgorithms.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringconverter.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringlist.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringliteral.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringmatcher.h
@@ -66,9 +78,12 @@ D:/work_software/Qt_work_project/sendServer/mainwindow.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qsystemdetection.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtaggedpointer.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtcore-config.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtextstream.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qthread.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtmetamacros.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtypeinfo.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qutf8stringview.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qvariant.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qvarlengtharray.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qversiontagging.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtGui/qbitmap.h
@@ -94,6 +109,12 @@ D:/work_software/Qt_work_project/sendServer/mainwindow.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtGui/qtransform.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtGui/qwindowdefs.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtGui/qwindowdefs_win.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/QTcpSocket
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qabstractsocket.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qhostaddress.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qtcpsocket.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qtnetwork-config.h
+ mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qtnetworkglobal.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtWidgets/QMainWindow
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtWidgets/qmainwindow.h
  mdp:D:/work_software/QT/6.2.4/mingw_64/include/QtWidgets/qsizepolicy.h
@@ -224,6 +245,7 @@ D:/work_software/Qt_work_project/sendServer/mainwindow.h
  mdp:D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ext/string_conversions.h
  mdp:D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ext/type_traits.h
  mdp:D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/functional
+ mdp:D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/future
  mdp:D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/initializer_list
  mdp:D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ios
  mdp:D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/iosfwd
@@ -313,6 +335,7 @@ D:/work_software/Qt_work_project/sendServer/mainwindow.h
  mdp:D:/work_software/QT/Tools/mingw1120_64/x86_64-w64-mingw32/include/wctype.h
  mdp:D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Debug/sendServer_autogen/moc_predefs.h
  mdp:D:/work_software/Qt_work_project/sendServer/mainwindow.h
+ mdp:D:/work_software/Qt_work_project/sendServer/sendfile.h
 D:/work_software/Qt_work_project/sendServer/mainwindow.cpp
  uic:./ui_mainwindow.h
 D:/work_software/Qt_work_project/sendServer/main.cpp

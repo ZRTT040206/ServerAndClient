@@ -1,5 +1,7 @@
 D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Debug/sendServer_autogen/EWIEGA46WW/moc_mainwindow.cpp: D:/work_software/Qt_work_project/sendServer/mainwindow.h \
   D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-Debug/sendServer_autogen/moc_predefs.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/QObject \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/QThread \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qalgorithms.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qanystringview.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qarraydata.h \
@@ -20,18 +22,25 @@ D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontainerfwd.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontainerinfo.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontainertools_impl.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontiguouscache.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdatastream.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdeadlinetimer.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdebug.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qelapsedtimer.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qflags.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qgenericatomic.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qglobal.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qglobalstatic.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qhash.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qhashfunctions.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qiodevice.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qiodevicebase.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qiterable.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qiterator.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qline.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qlist.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qlogging.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qmap.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qmargins.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qmath.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qmetacontainer.h \
@@ -49,12 +58,15 @@ D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qrefcount.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qscopedpointer.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qscopeguard.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qset.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qshareddata.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qshareddata_impl.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qsharedpointer.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qsharedpointer_impl.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qsize.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstring.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringalgorithms.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringconverter.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringlist.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringliteral.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qstringmatcher.h \
@@ -64,9 +76,12 @@ D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qsystemdetection.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtaggedpointer.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtcore-config.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtextstream.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qthread.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtmetamacros.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtypeinfo.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qutf8stringview.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qvariant.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qvarlengtharray.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qversiontagging.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtGui/qbitmap.h \
@@ -92,6 +107,12 @@ D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-
   D:/work_software/QT/6.2.4/mingw_64/include/QtGui/qtransform.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtGui/qwindowdefs.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtGui/qwindowdefs_win.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/QTcpSocket \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qabstractsocket.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qhostaddress.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qtcpsocket.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qtnetwork-config.h \
+  D:/work_software/QT/6.2.4/mingw_64/include/QtNetwork/qtnetworkglobal.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtWidgets/QMainWindow \
   D:/work_software/QT/6.2.4/mingw_64/include/QtWidgets/qmainwindow.h \
   D:/work_software/QT/6.2.4/mingw_64/include/QtWidgets/qsizepolicy.h \
@@ -222,6 +243,7 @@ D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-
   D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ext/string_conversions.h \
   D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ext/type_traits.h \
   D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/functional \
+  D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/future \
   D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/initializer_list \
   D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ios \
   D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/iosfwd \
@@ -308,4 +330,5 @@ D:/work_software/Qt_work_project/sendServer/build/Desktop_Qt_6_2_4_MinGW_64_bit-
   D:/work_software/QT/Tools/mingw1120_64/x86_64-w64-mingw32/include/sys/types.h \
   D:/work_software/QT/Tools/mingw1120_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/work_software/QT/Tools/mingw1120_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/work_software/QT/Tools/mingw1120_64/x86_64-w64-mingw32/include/wctype.h
+  D:/work_software/QT/Tools/mingw1120_64/x86_64-w64-mingw32/include/wctype.h \
+  D:/work_software/Qt_work_project/sendServer/sendfile.h

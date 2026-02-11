@@ -39,6 +39,7 @@ public:
     QLabel *label_2;
     QPushButton *ConnectServer;
     QLabel *ConnectMessage;
+    QPushButton *pushButton_3;
     QWidget *widget_2;
     QHBoxLayout *horizontalLayout;
     QLineEdit *lineEdit;
@@ -85,6 +86,9 @@ public:
         ConnectMessage = new QLabel(widget);
         ConnectMessage->setObjectName(QString::fromUtf8("ConnectMessage"));
         ConnectMessage->setGeometry(QRect(10, 60, 221, 31));
+        pushButton_3 = new QPushButton(widget);
+        pushButton_3->setObjectName(QString::fromUtf8("pushButton_3"));
+        pushButton_3->setGeometry(QRect(380, 50, 71, 21));
 
         verticalLayout->addWidget(widget);
 
@@ -154,6 +158,7 @@ public:
         label_2->setText(QCoreApplication::translate("MainWindow", "Port", nullptr));
         ConnectServer->setText(QCoreApplication::translate("MainWindow", "\350\277\236\346\216\245\346\234\215\345\212\241\345\231\250", nullptr));
         ConnectMessage->setText(QString());
+        pushButton_3->setText(QCoreApplication::translate("MainWindow", "\346\226\255\345\274\200\350\277\236\346\216\245", nullptr));
         pushButton->setText(QCoreApplication::translate("MainWindow", "\351\200\211\346\213\251\346\226\207\344\273\266", nullptr));
         pushButton_2->setText(QCoreApplication::translate("MainWindow", "\345\217\221\351\200\201\346\226\207\344\273\266", nullptr));
     } // retranslateUi

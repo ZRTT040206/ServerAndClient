@@ -12,9 +12,12 @@ public:
     void connectServer(unsigned short port,QString ip);
     //发送文件
     void sendFile(QString path);
+    void disConnectServer();
 signals:
     void connectOK();
     void gameover();
+    void connectFalse();
+
 private:
     QTcpSocket* m_tcp;
 };

@@ -113,6 +113,19 @@
         <string/>
        </property>
       </widget>
+      <widget class="QPushButton" name="pushButton_3">
+       <property name="geometry">
+        <rect>
+         <x>380</x>
+         <y>50</y>
+         <width>71</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>断开连接</string>
+       </property>
+      </widget>
      </widget>
     </item>
     <item>

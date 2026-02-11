@@ -5,19 +5,33 @@
 #include "QHostAddress"
 SendFile::SendFile(QObject *parent)
     : QObject{parent}
-{}
+{
+    m_tcp = new QTcpSocket;
+    connect(m_tcp,&QTcpSocket::connected,this,&SendFile::connectOK);
+    connect(m_tcp, &QTcpSocket::disconnected, this, [=](){
+        m_tcp->deleteLater();   // 安全释放 socket
+        m_tcp = nullptr;
+        emit gameover();
+    });
+}
 
 void SendFile::connectServer(unsigned short port, QString ip)
 {
     //连接服务器
-    m_tcp = new QTcpSocket;
-    m_tcp->connectToHost(QHostAddress(ip),port);//连接成功会发送信号
-    connect(m_tcp,&QTcpSocket::connected,this,&SendFile::connectOK);
-    connect(m_tcp,&QTcpSocket::disconnected,this,[=](){
-        m_tcp->close();
-        deleteLater();
-        emit gameover();
-    });
+    if(!m_tcp) {
+        // 如果 socket 被删除了，重新创建
+        m_tcp = new QTcpSocket();
+
+        connect(m_tcp, &QTcpSocket::connected, this, &SendFile::connectOK);
+        connect(m_tcp, &QTcpSocket::disconnected, this, [=]() {
+            m_tcp->deleteLater();
+            m_tcp = nullptr;
+            emit gameover();
+        });
+    }
+    if(m_tcp->state() == QAbstractSocket::UnconnectedState)
+        m_tcp->connectToHost(QHostAddress(ip), port);
+    else emit connectFalse();
 }
 
 void SendFile::sendFile(QString path)
@@ -29,5 +43,14 @@ void SendFile::sendFile(QString path)
 
         // 等待发送完毕
         m_tcp->waitForBytesWritten();
+    }
+}
+
+void SendFile::disConnectServer()
+{
+    if(m_tcp && m_tcp->state() != QAbstractSocket::UnconnectedState)
+    {
+        m_tcp->disconnectFromHost(); // 异步断开
+        // 等待 disconnected 信号触发 gameover
     }
 }

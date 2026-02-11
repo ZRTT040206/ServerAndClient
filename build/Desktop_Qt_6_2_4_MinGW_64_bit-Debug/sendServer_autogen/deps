@@ -1,5 +1,6 @@
 sendServer_autogen/timestamp: \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/QObject \
+	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/QThread \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qalgorithms.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qanystringview.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qarraydata.h \
@@ -22,7 +23,9 @@ sendServer_autogen/timestamp: \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontainertools_impl.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qcontiguouscache.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdatastream.h \
+	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdeadlinetimer.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qdebug.h \
+	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qelapsedtimer.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qflags.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qgenericatomic.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qglobal.h \
@@ -73,6 +76,7 @@ sendServer_autogen/timestamp: \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtaggedpointer.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtcore-config.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtextstream.h \
+	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qthread.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtmetamacros.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qtypeinfo.h \
 	D:/work_software/QT/6.2.4/mingw_64/include/QtCore/qutf8stringview.h \
@@ -357,6 +361,7 @@ sendServer_autogen/timestamp: \
 	D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ext/string_conversions.h \
 	D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ext/type_traits.h \
 	D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/functional \
+	D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/future \
 	D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/initializer_list \
 	D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/ios \
 	D:/work_software/QT/Tools/mingw1120_64/lib/gcc/x86_64-w64-mingw32/11.2.0/include/c++/iosfwd \

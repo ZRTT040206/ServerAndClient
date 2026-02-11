@@ -12,33 +12,46 @@ MainWindow::MainWindow(QWidget *parent)
     ui->Port->setText("9999");
     ui->progressBar->setRange(0,100);
     ui->progressBar->setValue(0);
+    ui->ConnectMessage->setText("未连接");
 
+    ui->ConnectServer->setEnabled(true);
+    ui->pushButton_3->setEnabled(false);
     //创建子对象
-    QThread *t  = new QThread;
+    t  = new QThread;
     //创建任务对象
-    SendFile * worker = new SendFile;
+    worker = new SendFile;
 
     worker->moveToThread(t);//将worker这个类移动到线程t中,此时worker中的函数运行便在子线程中，与主线程运行不排斥
     connect(this,&MainWindow::startConnect,worker,&SendFile::connectServer);
+    connect(this,&MainWindow::disConnect,worker,&SendFile::disConnectServer);
     connect(this,&MainWindow::startsend,worker,&SendFile::sendFile);
     connect(worker,&SendFile::connectOK,this,[=](){
         QMessageBox::information(this, "Connection Status", "The connection was successful.");
         QString s = "连接到了ip:";
         s+=ui->IP->toPlainText();
         ui->ConnectMessage->setText(s);
+        ui->ConnectServer->setEnabled(false);
+        ui->pushButton_3->setEnabled(true);
     });
     connect(worker,&SendFile::gameover,this,[=](){
-        t->quit();
-        t->wait();//等待退出完成
-        worker->deleteLater();
-        t->deleteLater();
+        QMessageBox::information(this, "Connection Status", "The Disconnection was successful.");
         ui->ConnectMessage->setText("未连接");
+        ui->ConnectServer->setEnabled(true);
+        ui->pushButton_3->setEnabled(false);
     });
+    connect(worker,&SendFile::connectFalse,this,[=](){
+        QMessageBox::information(this, "Connection Status", "Connect faild,please check the IP address or port.");
+    });
+    //connect(t, &QThread::finished,worker, &QObject::deleteLater);
     t->start();
 }
 
 MainWindow::~MainWindow()
 {
+    t->quit();
+    t->wait();//等待退出完成
+    delete worker;
+    delete t;
     delete ui;
 }
 
@@ -56,5 +69,11 @@ void MainWindow::on_pushButton_clicked()
     QString mess = ui->lineEdit->text();
     ui->lineEdit->clear();
     emit startsend(mess);
+}
+
+
+void MainWindow::on_pushButton_3_clicked()
+{
+    emit disConnect();
 }
 
